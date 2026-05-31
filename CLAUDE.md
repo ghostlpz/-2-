@@ -4,11 +4,14 @@ This file provides guidance for AI assistants (Claude Code and similar tools) wo
 
 ## Repository Status
 
-This is a freshly initialized Git repository with no source code yet. The branch `claude/add-claude-documentation-TgaaH` was created to add this documentation.
+This is a freshly initialized Git repository with no application source code yet. The only tracked file is this `CLAUDE.md`. Documentation was first added on `claude/add-claude-documentation-TgaaH`, and is maintained on subsequent `claude/*` documentation branches (currently `claude/claude-md-docs-uBh6K`).
+
+Until application code lands, the **"When the Project Gets Code"** section at the bottom is the to-do list for filling this file out.
 
 ## Git Conventions
 
-- **Default development branch**: `claude/add-claude-documentation-TgaaH` (current feature branch)
+- **Active development branch**: `claude/claude-md-docs-uBh6K` (current feature branch for documentation updates)
+- **Branch naming**: Feature work uses `claude/<short-description>-<suffix>` branches; open a pull request rather than committing to `main`/`master`
 - **Remote**: `ghostlpz/-2-` via local proxy
 - **Commit signing**: Enabled via SSH key — do not skip hooks or bypass signing
 - **Commit messages**: Use short imperative subject lines (e.g., "Add user authentication", not "Added user authentication")
